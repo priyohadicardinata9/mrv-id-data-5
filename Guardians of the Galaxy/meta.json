@@ -1,0 +1,78 @@
+{
+  "title": "Guardians of the Galaxy",
+  "description": "",
+  "tags": [],
+  "sourceFile": "Guardians of the Galaxy.mp4",
+  "segmentTime": 4,
+  "subtitles": [
+    {
+      "id": "indonesia",
+      "lang": "id",
+      "label": "Indonesia",
+      "file": "subs/indonesia.vtt",
+      "sourceFile": "internal#s:2 (mov_text)",
+      "cues": 1231,
+      "default": true
+    },
+    {
+      "id": "english_cc",
+      "lang": "en",
+      "label": "English (CC)",
+      "file": "subs/english_cc.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 1667,
+      "default": false
+    },
+    {
+      "id": "japanese",
+      "lang": "ja",
+      "label": "Japanese",
+      "file": "subs/japanese.vtt",
+      "sourceFile": "internal#s:3 (mov_text)",
+      "cues": 1211,
+      "default": false
+    },
+    {
+      "id": "chinese",
+      "lang": "zh",
+      "label": "Chinese",
+      "file": "subs/chinese.vtt",
+      "sourceFile": "internal#s:1 (mov_text)",
+      "cues": 1691,
+      "default": false
+    }
+  ],
+  "posterSource": "imdb:tt2015381",
+  "createdAt": "2026-12-20T08:24:36Z",
+  "imdbId": "tt2015381",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    },
+    {
+      "id": "audio_ja",
+      "lang": "ja",
+      "label": "Japanese",
+      "default": false,
+      "uri": "audio_ja/index.m3u8"
+    },
+    {
+      "id": "audio_zh",
+      "lang": "zh",
+      "label": "Mandarin",
+      "default": false,
+      "uri": "audio_zh/index.m3u8"
+    }
+  ]
+}
